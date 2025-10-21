@@ -38,6 +38,13 @@ firstSpiritModule {
     vendor = project.property("firstSpiritModule.vendor") as String
 }
 
+/**
+ * Ensure compliance with FirstSpirit Module build
+ */
+tasks.check {
+    dependsOn(tasks.checkCompliance)
+}
+
 /*
  * Verify gradle.properties values
  */
